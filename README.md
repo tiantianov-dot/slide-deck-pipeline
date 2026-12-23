@@ -49,7 +49,7 @@ assets/driver-template.mts   # deck driver template
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Original source code: [MIT + NO CLAUDE 1.0](LICENSE) (LicenseRef-MITNC-1.0). Third-party components retain their existing licenses; prior grants are unaffected.
 
 ---
 
@@ -74,4 +74,4 @@ MIT — see [LICENSE](LICENSE).
 
 ### 许可
 
-MIT，见 [LICENSE](LICENSE)。
+原创源代码采用 [MIT + NO CLAUDE 1.0](LICENSE)，第三方组件保留原许可证，既有授权不受影响。
